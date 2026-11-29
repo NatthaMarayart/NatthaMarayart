@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/NatthaMarayart"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nattha%20Marayart&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Product%20Engineer%20Manager%20%C2%B7%20Fintech%20%26%20Payments&descSize=22&descAlignY=64" width="100%" alt="Nattha Marayart, Product Engineer Manager" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+10+years+in+product+and+projects.;%3E+building+payments+%40+reservepay.;%3E+running+ruby+and+co.+on+the+side." width="100%" alt="Typing lines" />
+  <a href="https://github.com/NatthaMarayart"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=64&duration=1&pause=100000&color=FFFFFF&background=A21517&center=true&vCenter=true&width=854&height=140&lines=Nattha+Marayart" width="100%" alt="Nattha Marayart" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+product+engineer+manager+%40+reservepay.;%3E+7+yrs+projects%2C+3+yrs+product.;%3E+running+ruby+and+co.+on+the+side." width="100%" alt="Typing lines" />
 </p>
 
 <p align="center">
@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/10%2B-years_in_product-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="10+ years in product" />
+  <img src="https://img.shields.io/badge/7_yrs-project_management-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="7 years in project management" />
+  <img src="https://img.shields.io/badge/3_yrs-product_management-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3 years in product management" />
   <img src="https://img.shields.io/badge/3-industries:_fintech,_healthtech,_B2G-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3 industries" />
   <img src="https://img.shields.io/badge/2-side_ventures-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="2 side ventures" />
 </p>
@@ -21,7 +22,7 @@ me = {
     "does":     "product for payment gateways and e-wallets",
     "based":    "Bangkok, Thailand",
     "now":      "Product Engineer Manager @ Reservepay",
-    "was":      "Senior Product Manager @ JITTA Wealth ,WealthTech in Thailand",
+    "was":      "Senior Product Manager @ Jitta Wealth, WealthTech in Thailand",
     "degree":   "BBA, Silpakorn University",
     "learning": "AI tools for product teams",
     "speaks":   ["Thai", "English"],
@@ -46,12 +47,12 @@ me = {
     <td valign="top">Payment gateway product: Terminal App & EDC, Reservepay Wallet and compliance docs.</td>
   </tr>
   <tr>
-    <td width="36%" valign="top"><b>Product Manager</b><br /><sub>Jitta Wealth, Bangkok · ~3 years</sub></td>
+    <td width="36%" valign="top"><b>Senior Product Manager</b><br /><sub>Jitta Wealth, Bangkok · ~3 years</sub></td>
     <td valign="top">Fintech and wealth management product.</td>
   </tr>
   <tr>
     <td width="36%" valign="top"><b>Earlier</b><br /><sub>Data Wow, Beeative, WHYING</sub></td>
-    <td valign="top">data/AI and healthtech products.</td>
+    <td valign="top">Data/AI and healthtech products.</td>
   </tr>
 </table>
 
@@ -72,7 +73,7 @@ me = {
       <p>Tracks dog and cat symptoms and vaccines, ready to show at vet or grooming visits.</p>
       <p><code>Product</code> <code>MVP</code></p>
     </td>
-</tr>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🏠 PawRental</h3>
@@ -83,3 +84,26 @@ me = {
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://www.tiktok.com/@techpearlies">@techpearlies</a></h3>
       <sub><b>content channel</b></sub>
+      <p>TikTok channel on AI tools, product management and fintech.</p>
+    </td>
+  </tr>
+</table>
+
+## 🧰 stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,figma,notion&theme=dark" alt="GitHub, Figma, Notion" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Xcode-0A0A0A?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
+  <img src="https://img.shields.io/badge/SQL-0A0A0A?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Claude_AI-0A0A0A?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
+</p>
+<p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
+
+<p align="center">
+  <a href="mailto:natthamyt@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
+</p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1&pause=100000&color=FFFFFF&background=A21517&center=true&vCenter=true&width=854&height=70&lines=thanks+for+stopping+by" width="100%" alt="Thanks for stopping by" /></p>
