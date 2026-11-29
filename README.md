@@ -1,20 +1,85 @@
-# Hi, I'm Mook 👋
+<p align="center">
+  <a href="https://github.com/NatthaMarayart"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nattha%20Marayart&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Product%20Engineer%20Manager%20%C2%B7%20Fintech%20%26%20Payments&descSize=22&descAlignY=64" width="100%" alt="Nattha Marayart, Product Engineer Manager" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+10+years+in+product+and+projects.;%3E+building+payments+%40+reservepay.;%3E+running+ruby+and+co.+on+the+side." width="100%" alt="Typing lines" />
+</p>
 
-Senior Product Manager / Product Owner — ~10 years across fintech, healthtech, and B2B/B2G enterprise. I scope, spec, and build products end-to-end, using AI tools to go from idea to shipped product without a dev team.
+<p align="center">
+  <a href="https://www.linkedin.com/in/natthamarayart"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:natthamyt@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
+</p>
 
-## Featured Work
+<p align="center">
+  <img src="https://img.shields.io/badge/10%2B-years_in_product-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="10+ years in product" />
+  <img src="https://img.shields.io/badge/3-industries:_fintech,_healthtech,_B2G-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="3 industries" />
+  <img src="https://img.shields.io/badge/2-side_ventures-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="2 side ventures" />
+</p>
 
-**[Ruby & Co. — Pet-Safe Floor Cleaner Brand](https://github.com/NatthaMarayart/mooknorules/blob/main/ruby-and-co-case-study.md)**
-Founder-built brand website: positioning, design, and build, vibe-coded with Claude/Claude Code, deployed on Cloudflare.
+## 🧬 about
 
-**[Ruby & Co. Loyalty Program — LINE Mini App](https://github.com/NatthaMarayart/mooknorules/blob/main/loyalty-line-miniapp-case-study.md)**
-Scoped and spec'd a customer loyalty system on LINE Mini App, deployed to production.
+```python
+me = {
+    "does":     "product for payment gateways and e-wallets",
+    "based":    "Bangkok, Thailand",
+    "now":      "Product Engineer Manager @ Reservepay",
+    "was":      "Senior Product Manager @ JITTA Wealth ,WealthTech in Thailand",
+    "degree":   "BBA, Silpakorn University",
+    "learning": "AI tools for product teams",
+    "speaks":   ["Thai", "English"],
+}
+```
 
-## What I Do
-- Product strategy & spec writing (PRDs, user flows, decision logs)
-- Prototyping with AI tools (Claude, Claude Code)
-- Fintech, pet-care/wellness, and solopreneur product ventures
+<details>
+<summary><b>🌱 how I got here. click for the short version</b></summary>
+<br />
+<table>
+  <tr><td><b>7 yrs</b></td><td>Project Manager, shipping B2B and B2G projects end to end</td></tr>
+  <tr><td><b>3 yrs</b></td><td>Moved into product: fintech, healthtech, data/AI and B2G platforms</td></tr>
+  <tr><td><b>2026</b></td><td>Joined Reservepay to lead product in Engineering, reporting to the CTO</td></tr>
+</table>
+</details>
 
-## Find Me
-- TikTok: [@techpearlies](https://www.tiktok.com/@techpearlies) — AI tools, PM, fintech
-- Ruby & Co.: [rubyandco.store](https://rubyandco.store)
+## 💼 experience
+
+<table>
+  <tr>
+    <td width="36%" valign="top"><b>Product Engineer Manager</b><br /><sub>Reservepay, Bangkok · 2026 to now</sub></td>
+    <td valign="top">Payment gateway product: Terminal App & EDC, Reservepay Wallet and compliance docs.</td>
+  </tr>
+  <tr>
+    <td width="36%" valign="top"><b>Product Manager</b><br /><sub>Jitta Wealth, Bangkok · ~3 years</sub></td>
+    <td valign="top">Fintech and wealth management product.</td>
+  </tr>
+  <tr>
+    <td width="36%" valign="top"><b>Earlier</b><br /><sub>Data Wow, Beeative, WHYING</sub></td>
+    <td valign="top">data/AI and healthtech products.</td>
+  </tr>
+</table>
+
+## 🚀 projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧴 <a href="https://rubyandco.store">Ruby & Co.</a></h3>
+      <sub><b>pet-safe home care · live store</b></sub>
+      <p>A pet-safe floor cleaner brand, from product testing to launch and fulfillment.</p>
+      <p><code>Branding</code> <code>E-commerce</code> <code>TikTok</code></p>
+      <a href="https://rubyandco.store"><img src="https://img.shields.io/badge/visit_the_store-A21517?style=for-the-badge" alt="Visit the store" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🩺 PetButler</h3>
+      <sub><b>pet health tracker</b></sub>
+      <p>Tracks dog and cat symptoms and vaccines, ready to show at vet or grooming visits.</p>
+      <p><code>Product</code> <code>MVP</code></p>
+    </td>
+</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏠 PawRental</h3>
+      <sub><b>LINE OA bot</b></sub>
+      <p>Matches user keywords to a database to help people find pet-friendly condos to rent.</p>
+      <p><code>LINE OA</code> <code>Chatbot</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://www.tiktok.com/@techpearlies">@techpearlies</a></h3>
+      <sub><b>content channel</b></sub>
